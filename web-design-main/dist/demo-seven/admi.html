@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>St. Maximilian Kolbe Province</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Lucide icons for Search and Menu -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        /* Custom Tailwind Configuration (using Inter font and specific colors) */
+        :root {
+            --primary-teal: #00A9A3; /* The main background color */
+            --header-link: #374151; /* A dark gray for links */
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6; /* Light gray page background */
+        }
+
+        .custom-teal-bg {
+            background-color: var(--primary-teal);
+        }
+
+        .header-link {
+            color: var(--header-link);
+        }
+    </style>
+</head>
+<body class="min-h-screen">
+
+    <!-- 1. HEADER SECTION (Top Navigation Bar) -->
+    <header class="bg-white shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center h-16">
+            <!-- Logo -->
+            <div class="flex-shrink-0">
+                <!-- Using a simple text logo with the color from the image -->
+                <a href="#" class="flex items-center space-x-2">
+                    <!-- Placeholder for the logo image/icon -->
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-[#00A9A3]"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                    <div class="text-lg font-bold text-gray-800 leading-tight">
+                        OFM CONVENTUALS
+                        <div class="text-xs font-normal header-link">ST MAXIMILIAN KOLBE PROVINCE, INDIA</div>
+                    </div>
+                </a>
+            </div>
+
+            <!-- Desktop Navigation Links -->
+            <nav class="hidden md:flex md:space-x-8 text-sm font-medium">
+                <a href="#" class="header-link hover:text-gray-900 transition duration-150 ease-in-out">About us</a>
+                <a href="#" class="header-link hover:text-gray-900 transition duration-150 ease-in-out">Administration</a>
+                <a href="#" class="header-link hover:text-gray-900 transition duration-150 ease-in-out">Friaries</a>
+                <a href="#" class="header-link hover:text-gray-900 transition duration-150 ease-in-out">Ministries</a>
+                <a href="#" class="header-link hover:text-gray-900 transition duration-150 ease-in-out">Vocation</a>
+                <a href="#" class="header-link hover:text-gray-900 hover:border-b-2 hover:border-[#00A9A3] transition duration-150 ease-in-out">Set up of the Province</a>
+                <a href="#" class="header-link hover:text-gray-900 transition duration-150 ease-in-out">Gallery</a>
+                <a href="#" class="header-link hover:text-gray-900 transition duration-150 ease-in-out">Contact us</a>
+            </nav>
+
+            <!-- Search and Mobile Menu Icons -->
+            <div class="flex items-center space-x-4">
+                <button aria-label="Search" class="flex items-center text-gray-500 hover:text-gray-900 transition duration-150 ease-in-out">
+                    <span class="text-sm font-medium hidden sm:inline mr-1">Search</span>
+                    <i data-lucide="search" class="w-5 h-5"></i>
+                </button>
+                <button aria-label="Menu" class="md:hidden text-gray-500 hover:text-gray-900 transition duration-150 ease-in-out">
+                    <i data-lucide="menu" class="w-6 h-6"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- 2. MAIN CONTENT SECTION (Member Grid) -->
+    <main class="max-w-6xl mx-auto p-4 md:p-8">
+        <div class="custom-teal-bg p-8 md:p-12 rounded-2xl shadow-xl">
+            <!-- Section Title -->
+            <h1 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-white text-center tracking-wider mb-10 mt-4">
+                ST. MAXIMILIAN KOLBE PROVINCE<br>INDIA
+            </h1>
+
+            <!-- Grid Container -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 justify-items-center">
+
+                <!-- Member 1: Minister Provincial -->
+                <div class="w-full max-w-xs bg-white rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:scale-[1.03]">
+                    <div class="aspect-square bg-gray-200 rounded-t-xl overflow-hidden">
+                        <!-- Image Placeholder (replace with actual image later) -->
+                        <img src="https://placehold.co/400x400/eeeeee/374151?text=Image" alt="Fr. Michael EARALY" class="w-full h-full object-cover" onerror="this.onerror=null;this.src='https://placehold.co/400x400/eeeeee/374151?text=Image'">
+                    </div>
+                    <div class="p-4 text-center">
+                        <p class="text-sm font-semibold text-gray-900">Fr. Michael<br>EARALY OFM CONV.</p>
+                        <p class="text-xs text-gray-500 mt-1">Minister Provincial</p>
+                    </div>
+                </div>
+
+                <!-- Member 2: Provincial Vicar -->
+                <div class="w-full max-w-xs bg-white rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:scale-[1.03]">
+                    <div class="aspect-square bg-gray-200 rounded-t-xl overflow-hidden">
+                        <img src="https://placehold.co/400x400/eeeeee/374151?text=Image" alt="Fr. Alphonse VAZHAPARADY" class="w-full h-full object-cover" onerror="this.onerror=null;this.src='https://placehold.co/400x400/eeeeee/374151?text=Image'">
+                    </div>
+                    <div class="p-4 text-center">
+                        <p class="text-sm font-semibold text-gray-900">Fr. Alphonse<br>VAZHAPARADY OFM CONV.</p>
+                        <p class="text-xs text-gray-500 mt-1">Provincial Vicar</p>
+                    </div>
+                </div>
+
+                <!-- Member 3: Provincial Secretary -->
+                <div class="w-full max-w-xs bg-white rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:scale-[1.03]">
+                    <div class="aspect-square bg-gray-200 rounded-t-xl overflow-hidden">
+                        <img src="https://placehold.co/400x400/eeeeee/374151?text=Image" alt="Fr. Patrick KANNADAN" class="w-full h-full object-cover" onerror="this.onerror=null;this.src='https://placehold.co/400x400/eeeeee/374151?text=Image'">
+                    </div>
+                    <div class="p-4 text-center">
+                        <p class="text-sm font-semibold text-gray-900">Fr. Patrick<br>KANNADAN OFM CONV.</p>
+                        <p class="text-xs text-gray-500 mt-1">Provincial Secretary</p>
+                    </div>
+                </div>
+
+                <!-- Member 4: Provincial Definitor -->
+                <div class="w-full max-w-xs bg-white rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:scale-[1.03]">
+                    <div class="aspect-square bg-gray-200 rounded-t-xl overflow-hidden">
+                        <img src="https://placehold.co/400x400/eeeeee/374151?text=Image" alt="Fr. Sinto THIRUTHEL" class="w-full h-full object-cover" onerror="this.onerror=null;this.src='https://placehold.co/400x400/eeeeee/374151?text=Image'">
+                    </div>
+                    <div class="p-4 text-center">
+                        <p class="text-sm font-semibold text-gray-900">Fr. Sinto<br>THIRUTHEL OFM CONV.</p>
+                        <p class="text-xs text-gray-500 mt-1">Provincial Definitor</p>
+                    </div>
+                </div>
+
+                <!-- Member 5: Provincial Definitor -->
+                <div class="w-full max-w-xs bg-white rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:scale-[1.03]">
+                    <div class="aspect-square bg-gray-200 rounded-t-xl overflow-hidden">
+                        <img src="https://placehold.co/400x400/eeeeee/374151?text=Image" alt="Fr. Justin PALAMATTATH" class="w-full h-full object-cover" onerror="this.onerror=null;this.src='https://placehold.co/400x400/eeeeee/374151?text=Image'">
+                    </div>
+                    <div class="p-4 text-center">
+                        <p class="text-sm font-semibold text-gray-900">Fr. Justin<br>PALAMATTATH OFM CONV.</p>
+                        <p class="text-xs text-gray-500 mt-1">Provincial Definitor</p>
+                    </div>
+                </div>
+
+                <!-- Member 6: Provincial Econom -->
+                <div class="w-full max-w-xs bg-white rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:scale-[1.03]">
+                    <div class="aspect-square bg-gray-200 rounded-t-xl overflow-hidden">
+                        <img src="https://placehold.co/400x400/eeeeee/374151?text=Image" alt="Fr. Kolbe PUTHENPURAYIL" class="w-full h-full object-cover" onerror="this.onerror=null;this.src='https://placehold.co/400x400/eeeeee/374151?text=Image'">
+                    </div>
+                    <div class="p-4 text-center">
+                        <p class="text-sm font-semibold text-gray-900">Fr. Kolbe<br>PUTHENPURAYIL OFM CONV.</p>
+                        <p class="text-xs text-gray-500 mt-1">Provincial Econom</p>
+                    </div>
+                </div>
+                
+                <!-- Member 7: Provincial Exactor (Centered in the third row) -->
+                <!-- The 'lg:col-start-2' class centers the item in a 3-column grid by starting it in the second column -->
+                <div class="w-full max-w-xs lg:col-start-2 bg-white rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:scale-[1.03]">
+                    <div class="aspect-square bg-gray-200 rounded-t-xl overflow-hidden">
+                        <img src="https://placehold.co/400x400/eeeeee/374151?text=Image" alt="Fr. James AYYAMKOIL" class="w-full h-full object-cover" onerror="this.onerror=null;this.src='https://placehold.co/400x400/eeeeee/374151?text=Image'">
+                    </div>
+                    <div class="p-4 text-center">
+                        <p class="text-sm font-semibold text-gray-900">Fr. James<br>AYYAMKOIL OFM CONV.</p>
+                        <p class="text-xs text-gray-500 mt-1">Provincial Exactor</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+    
+    <!-- 3. FOOTER SECTION -->
+    <footer class="bg-gray-800 text-white mt-12">
+        <div class="max-w-7xl mx-auto py-8 px-4 sm:px-6 lg:px-8 text-center">
+            <p class="text-sm">&copy; 2025 OFM CONVENTUALS. All Rights Reserved. | Designed by Gemini</p>
+            <div class="flex justify-center space-x-4 mt-2 text-xs">
+                <a href="#" class="text-gray-400 hover:text-white transition duration-150">Privacy Policy</a>
+                <a href="#" class="text-gray-400 hover:text-white transition duration-150">Terms of Use</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Initialize Lucide Icons -->
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>

@@ -1,0 +1,138 @@
+/* Targets ONLY the round image container */
+.featured-image.ratio.ratio-1x1 {
+  width: 90px !important;   /* Adjust this value */
+  height: 90px !important;  /* Must match width */
+  min-width: unset !important; /* Remove any min-width constraints */
+}
+
+/* Optional: Ensure image scales properly */
+.featured-image img.media-cover {
+  object-fit: cover !important; /* Maintains aspect ratio */
+}
+
+
+
+
+
+
+
+/* Import Inter font (include this in your HTML head too) */
+/* Or import it here if using preprocessor or inlined CSS */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap');
+
+/* Global Font and Body Styling */
+body {
+    font-family: 'Inter', sans-serif;
+    color: #333;
+    background-color: #fff;
+    margin: 0;
+    padding: 0;
+}
+
+/* Dark Mode Styling */
+body.dark {
+    color: #ddd;
+    background-color: #111;
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    margin: 0;
+    line-height: 1.2;
+}
+
+h1 { font-size: 2.5rem; }
+h2 { font-size: 2rem; }
+h3 { font-size: 1.75rem; }
+h4 { font-size: 1.5rem; }
+h5 { font-size: 1.25rem; }
+h6 { font-size: 1rem; }
+
+/* Paragraphs */
+p {
+    font-family: 'Inter', sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+    margin: 0 0 1.5rem 0;
+}
+
+/* Div elements */
+div {
+    font-family: 'Inter', sans-serif;
+}
+
+/* Category Tags */
+.category-tag {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: #007bff;
+    border-bottom: 2px solid #007bff;
+    padding-bottom: 2px;
+}
+
+/* Author & Date */
+.author-date {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.8rem;
+    color: #666;
+    margin-top: 0.5rem;
+}
+
+/* Post Titles and Excerpts */
+.post-title {
+    font-family: 'Inter', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #333;
+    margin: 0.5rem 0;
+}
+
+.post-excerpt {
+    font-family: 'Inter', sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #555;
+}
+
+/* Links */
+a {
+    text-decoration: none;
+    color: #007bff;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #0056b3;
+}
+
+/* Dark Mode Adjustments */
+body.dark .category-tag {
+    color: #00b3ff;
+    border-bottom-color: #00b3ff;
+}
+
+body.dark .author-date {
+    color: #aaa;
+}
+
+body.dark .post-title {
+    color: #ddd;
+}
+
+body.dark .post-excerpt {
+    color: #bbb;
+}
+
+body.dark a {
+    color: #00b3ff;
+}
+
+body.dark a:hover {
+    color: #0099ff;
+}
+
+
